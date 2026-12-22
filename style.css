@@ -3770,3 +3770,12 @@ footer {
   .edt-tabs { flex-wrap: wrap; }
   .edt-tab { font-size: 0.85rem; padding: 8px 14px; }
 }
+
+/* Encart offre fratrie (pages GS et CP) */
+.promo-fratrie {
+  background: linear-gradient(90deg, #071a45 0%, #0D2D6C 40%, #1a5f7a 75%, #18B7A0 100%);
+  padding: 18px 24px;
+}
+@media (max-width: 500px) {
+  .promo-fratrie { padding: 14px 12px; }
+}
